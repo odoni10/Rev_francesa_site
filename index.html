@@ -8,13 +8,108 @@
 </head>
 <body>
 
-	<header class="topo">
-		<a href="#inicio" class="marca">
+	<header class="menu-topo">
+		<div class="marca-calomnie">
 			<img src="img/svg/01-emblema-calomnie.svg" alt="">
 			CALOMNIE
-		</a>
-
+		</div>
+		<nav class="menu-links">
+			<a href="#problema">Problema</a>
+			<a href="#solucao">Solução</a>
+			<a href="#teste">Teste</a>
+			<a href="#historia">História</a>
+		</nav>
 	</header>
+
+	<section class="abertura">
+		<div class="abertura-texto">
+			<p class="abertura-local"> Paris, 1793 - o Terror </p>
+			<h1>Quem acusa também vai para a balança</h1>
+			<p>Calomnie  é o sistema que protege os cidadãos de denúncias falsas durante a Revolução Frencesa.</p>
+			<a href="#comite" class="botao-ouro">Testar uma Denúncia</a>
+		</div>
+		<img src="img/svg/08-liberdade-barrete-balanca.svg" alt="" class="abertura-imagem">
+	</section>
+
+	<section id="problema" class="secao-clara">
+		<p class="rotulo-secao">O Problema</p>
+		<h2>A Lei dos Suspeitos virou arma de de vizinho contra vizinho</h2>
+		<div class="cartoes">
+			<div class="cartao">
+				<img src="img/svg/02-pergaminho.svg" alt="">
+				<h3>Lei dos Suspeitos</h3>
+				<p>Em 1793, qualquer cidadão podia denunciar um vizinho quase sem provas.</p>
+			</div>
+			<div class="cartao">
+				<img src="img/svg/04-alerta.svg" alt="">
+				<h3>Vingança Pessoal</h3>
+				<p>Dívidas, disputas de terra e concorrêcia viravam acusações de traição.</p>
+			</div>
+			<div class="cartao">
+				<img src="img/svg/11-guilhotina.svg" alt="">
+				<h3>17 Mil execuções</h3>
+				<p>A maioria das vítimas do Terror era gente comum, não a nobreza.</p>
+			</div>
+		</div>
+	</section>
+
+	<section id="solucao" class="secao-escura">
+		<p class="rotulo-secao">A solução</p>
+		<h2>Calomnie coloca o denunciante na balança</h2>
+		<div class="cartoes">
+			<div class="cartao">
+				<img src="img/svg/03-lupa.svg" alt="">
+				<h3>Fato, data e testemunha</h3>
+				<p>Nenhuma denúncia é aceita só com uma opinião.</p>
+			</div>
+			<div class="cartao">
+				<img src="img/svg/04-alerta.svg" alt="">
+				<h3>Conflito de interesse</h3>
+				<p>O sistema avisa quando o denunciante tem algo a ganhar.</p>
+			</div>
+			<div class="cartao">
+				<img src="img/svg/05-lacre-k.svg" alt="">
+				<h3>Selo K</h3>
+				<p>Quem mente de propósito recebe o selo do caluniador</p>
+			</div>
+		</div>
+	</section>
+
+	<section id="comite" class="secao-clara">
+		<p class="rotulo-secao">Teste</p>
+		<h2>Você é o comitê</h2>
+		<p class="texto-apoio">Leia a denúncia abaixo e decida: Você a aceitaria?</p>
+		<div class="cartao-pergaminho">
+			<p>"Ele parece aristocrata e não gosta da República</p>
+		</div>
+		<div class="botoes-decisao">
+			<button class="botao-ouro" id="botao-aceitar">Aceitar</button>
+			<button class="botao-contorno" id="botao-recusar">Recusar</button>
+		</div>
+		<p id="resultado-comite" class="resultado-comite"></p>
+	</section>
+
+	<section id="linha-do-tempo" class="secao-escura">
+		<p class="rotulo-secao">História</p>
+		<h2>A revolução em 5 datas</h2>
+		<p class="texto-apoio">Clique em um ano para ver o que aconteceu.</p>
+		<div class="anos">
+			<button class="botao-ano ano-ativo" data-texto="Queda da Bastilha e Declaração dos Direitos do Homem e do Cidadão.">1789</button>
+			<button class="botao-ano" data-texto="Primeira Constituição: a França vira uma monarquia constitucional.">1791</button>
+			<button class="botao-ano" data-texto="Fim da monarquia e proclamação da República">1792</button>
+			<button class="botao-ano" data-texto="Lei dos suspeitos: começa o Terror">1793</button>
+			<button class="botao-ano" data-texto="Queda de Robespierre e fim do Terror">1794</button>
+		</div>
+		<div class="cartao-pergaminho">
+			<p id="texto-do-ano">Queda da Bastilha e Declaração dos Direitos do Homem e do Cidadão.</p>
+		</div>
+	</section>
+
+	<footer class="rodape">
+		<p class="rodape-citacao">A verdade também precisa de testemunhas.</p>
+		<p class="rodape-lema">Liberdade - Igualdade - Fraternidade</p>
+	</footer>
+
 
 	<script src="js/script.js"></script>
 </body>
